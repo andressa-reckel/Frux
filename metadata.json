@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Frux",
+  "description": "Seu box de hortifruti, toda semana. Pedidos de feira recorrentes, entregas agendadas e pagamento automático.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
